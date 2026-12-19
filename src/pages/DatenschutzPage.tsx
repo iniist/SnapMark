@@ -29,9 +29,8 @@ export function DatenschutzPage() {
         Der Schutz Ihrer personenbezogenen Daten ist mir wichtig. Orivo ist so gestaltet,
         dass so wenige Daten wie möglich verarbeitet werden. Das Bearbeiten von
         Screenshots (Hochladen, Markieren, Export als PNG) erfolgt vollständig lokal in
-        Ihrem Browser – dabei werden keine Bilddaten an einen Server übertragen. Eine
-        Anmeldung ist nur erforderlich, wenn Sie Projekte online speichern oder per Link
-        teilen möchten.
+        Ihrem Browser – dabei werden keine Bilddaten an einen Server übertragen. Es gibt
+        keine Konten und keine Anmeldung.
       </p>
 
       <Heading>3. Hosting (Netlify)</Heading>
@@ -57,36 +56,7 @@ export function DatenschutzPage() {
         Löschen der Browserdaten entfernt werden.
       </p>
 
-      <Heading>5. Konto, Anmeldung und gespeicherte Projekte (Supabase)</Heading>
-      <p>
-        Für Anmeldung, Datenbank und Dateispeicher nutze ich Supabase. Anbieter ist die
-        Supabase, Inc. (USA). Die Daten dieses Projekts werden in der Region eu-central-1
-        (Rechenzentrum Frankfurt am Main, Deutschland) innerhalb der EU gespeichert. Ein
-        Zugriff aus einem Drittland kann nicht vollständig ausgeschlossen werden und ist
-        durch Standardvertragsklauseln abgesichert; ein Vertrag zur Auftragsverarbeitung
-        besteht.
-      </p>
-      <p>
-        Die Anmeldung erfolgt passwortlos per „Magic Link“: Sie geben Ihre E-Mail-Adresse
-        ein und erhalten einen Anmeldelink per E-Mail. Verarbeitet werden hierfür Ihre
-        E-Mail-Adresse und Anmeldezeitpunkte. Speichern Sie ein Projekt, werden der
-        Projekttitel, Ihre Annotationen sowie das hochgeladene Bild in Ihrem Konto
-        abgelegt. Eine Selbstregistrierung ist nicht möglich; Konten werden ausschließlich
-        manuell auf Anfrage angelegt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO
-        (Bereitstellung der von Ihnen angeforderten Funktionen) bzw. lit. f DSGVO.
-      </p>
-
-      <Heading>6. Hochgeladene Bilder</Heading>
-      <p>
-        Speichern Sie ein Projekt, wird das zugehörige Bild im Dateispeicher von Supabase
-        (EU, s. o.) abgelegt. Die Ablagepfade enthalten nicht erratbare Kennungen.
-        Projekte sind standardmäßig privat; nur wenn Sie ein Projekt aktiv per Link teilen,
-        ist es über diesen Link abrufbar. Bitte beachten Sie, dass hochgeladene Screenshots
-        personenbezogene Daten enthalten können – für deren Inhalt sind Sie verantwortlich.
-        Sie können gespeicherte Projekte samt Bild jederzeit selbst löschen.
-      </p>
-
-      <Heading>7. Kontaktaufnahme</Heading>
+      <Heading>5. Kontaktaufnahme</Heading>
       <p>
         Wenn Sie mich per E-Mail kontaktieren , werden
         Ihre Angaben zur Bearbeitung der Anfrage verarbeitet. Rechtsgrundlage ist Art. 6
@@ -95,16 +65,15 @@ export function DatenschutzPage() {
         Aufbewahrungspflichten entgegenstehen.
       </p>
 
-      <Heading>8. Cookies und lokale Speicherung</Heading>
+      <Heading>6. Cookies und lokale Speicherung</Heading>
       <p>
         Orivo setzt keine Tracking- oder Marketing-Cookies ein und bindet keine Analyse-
         oder Werbedienste ein. Verwendet wird ausschließlich technisch notwendige lokale
-        Speicherung (localStorage), etwa zur Aufrechterhaltung Ihrer Anmeldesitzung und zum
-        Speichern Ihrer Oberflächeneinstellungen. Hierfür ist nach § 25 Abs. 2 TDDDG keine
+        Speicherung (localStorage), etwa zum Speichern Ihrer Oberflächeneinstellungen. Hierfür ist nach § 25 Abs. 2 TDDDG keine
         Einwilligung erforderlich, weshalb kein Cookie-Banner angezeigt wird.
       </p>
 
-      <Heading>9. Ihre Rechte</Heading>
+      <Heading>7. Ihre Rechte</Heading>
       <p>
         Sie haben im Rahmen der gesetzlichen Vorgaben das Recht auf Auskunft (Art. 15
         DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung
@@ -112,7 +81,7 @@ export function DatenschutzPage() {
         Wenden Sie sich hierzu an die oben genannte Kontaktadresse.
       </p>
 
-      <Heading>10. Beschwerderecht</Heading>
+      <Heading>8. Beschwerderecht</Heading>
       <p>
         Ihnen steht ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde zu,
         insbesondere in dem Mitgliedstaat Ihres Aufenthaltsorts oder des mutmaßlichen
@@ -120,15 +89,14 @@ export function DatenschutzPage() {
         Datenschutz und die Informationsfreiheit Baden-Württemberg.
       </p>
 
-      <Heading>11. Speicherdauer</Heading>
+      <Heading>9. Speicherdauer</Heading>
       <p>
         Personenbezogene Daten werden nur so lange gespeichert, wie es für die genannten
-        Zwecke erforderlich ist. Kontodaten und gespeicherte Projekte werden gelöscht, wenn
-        Sie das Projekt löschen bzw. Ihr Konto aufgelöst wird.
+        Zwecke erforderlich ist. Orivo selbst speichert keine Daten auf einem Server.
       </p>
 
-      <Heading>12. Stand</Heading>
-      <p>Diese Datenschutzerklärung wird bei Bedarf angepasst. Stand: Juli 2026.</p>
+      <Heading>10. Stand</Heading>
+      <p>Diese Datenschutzerklärung wird bei Bedarf angepasst. Stand: Dezember 2026.</p>
     </TextPage>
   )
 }
