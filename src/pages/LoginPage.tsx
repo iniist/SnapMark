@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { Link, Navigate } from 'react-router-dom'
+import { Navigate } from 'react-router-dom'
 import { Loader2, MailCheck, Wand2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -88,12 +88,6 @@ export function LoginPage() {
                       Magic Link senden
                     </Button>
                   </form>
-                  <p className="mt-6 border-t pt-4 text-center text-sm text-muted-foreground">
-                    Noch kein Zugang?{' '}
-                    <Link to="/zugang" className="font-medium text-primary hover:underline">
-                      Zugang anfragen
-                    </Link>
-                  </p>
                 </>
               ) : (
                 <p className="mt-6 rounded-lg border border-dashed p-4 text-sm text-muted-foreground">

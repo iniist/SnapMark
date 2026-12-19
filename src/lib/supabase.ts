@@ -2,13 +2,15 @@ import { createClient, type SupabaseClient } from '@supabase/supabase-js'
 
 const url = import.meta.env.VITE_SUPABASE_URL
 const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY
+/** Cloud-Speichern ist abgeschaltet. Nur mit VITE_ENABLE_CLOUD=true wieder an. */
+const cloudEnabled = import.meta.env.VITE_ENABLE_CLOUD === 'true'
 
 /**
- * Ohne konfigurierte Umgebungsvariablen läuft die App im reinen
- * Offline-Modus: Bearbeiten und Exportieren funktionieren, Speichern nicht.
+ * Standard ist der reine Lokal-Modus: Bearbeiten und Exportieren funktionieren,
+ * es gibt keine Anmeldung und kein Speichern in der Cloud.
  */
 export const supabase: SupabaseClient | null =
-  url && anonKey ? createClient(url, anonKey) : null
+  cloudEnabled && url && anonKey ? createClient(url, anonKey) : null
 
 export const isSupabaseConfigured = supabase !== null
 

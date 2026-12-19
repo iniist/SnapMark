@@ -7,9 +7,6 @@ export function Footer() {
       <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-3 text-sm text-muted-foreground sm:flex-row">
         <span>Orivo – Screenshots annotieren, direkt im Browser.</span>
         <nav className="flex items-center gap-5">
-          <Link to="/zugang" className="transition-colors hover:text-foreground">
-            Zugang anfragen
-          </Link>
           <Link to="/impressum" className="transition-colors hover:text-foreground">
             Impressum
           </Link>

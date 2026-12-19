@@ -88,7 +88,7 @@ export function DatenschutzPage() {
 
       <Heading>7. Kontaktaufnahme</Heading>
       <p>
-        Wenn Sie mich per E-Mail kontaktieren (etwa um einen Zugang anzufragen), werden
+        Wenn Sie mich per E-Mail kontaktieren , werden
         Ihre Angaben zur Bearbeitung der Anfrage verarbeitet. Rechtsgrundlage ist Art. 6
         Abs. 1 lit. b bzw. lit. f DSGVO. Die Daten werden gelöscht, sobald sie für die
         Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen
