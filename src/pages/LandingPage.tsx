@@ -15,13 +15,13 @@ const FEATURES = [
     icon: Lock,
     title: 'Privat',
     description:
-      'Deine Bilder bleiben lokal, solange du nicht speicherst. Gespeicherte Projekte sind standardmäßig privat.',
+      'Deine Bilder bleiben auf deinem Gerät. Kein Konto, kein Upload, nichts verlässt den Browser.',
   },
   {
     icon: Share2,
     title: 'Export als PNG',
     description:
-      'Exportiere das Ergebnis in Originalauflösung als PNG – oder teile es als Link mit einem Klick.',
+      'Exportiere das Ergebnis in Originalauflösung als PNG und nimm es mit, wohin du willst.',
   },
 ] as const
 
